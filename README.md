@@ -4,8 +4,10 @@
 |---|---|
 | Nama | Noel Marihot Tampubolon |
 | NIM | 312510419 |
+| Kelas | I251D |
 | Program Studi | Teknik Informatika |
 | Mata Kuliah | Pemrograman Web |
+| Dosen Pengampu | Agung Nugroho, S.Kom., M.Kom. |
 
 - **Praktikum 10**: PHP OOP dan Framework Modular
 - **Praktikum 11**: Autentikasi dan Manajemen Sesi PHP (diintegrasikan ke `lab10_php_oop/`, lihat bagian [Praktikum 11](#praktikum-11-autentikasi-dan-manajemen-sesi-php))
