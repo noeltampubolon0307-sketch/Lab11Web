@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #263238; }
+.topbar { background: #145a86; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+.whoami { font-size: 14px; }
+.topbar h1 { margin: 0; font-size: 20px; }
+.layout { display: flex; max-width: 1000px; margin: 20px auto; background: #fff; min-height: 380px; }
+.sidebar { width: 200px; background: #eaf2f8; padding: 16px 0; flex-shrink: 0; }
+.sidebar a { display: block; padding: 10px 20px; color: #145a86; text-decoration: none; }
+.sidebar a:hover { background: #d6e8f4; }
+.sidebar a.active { background: #145a86; color: #fff; }
+main { flex: 1; padding: 20px 24px; }
+main h2 { margin-top: 0; color: #145a86; }
+table { border-collapse: collapse; width: 100%; margin: 14px 0; }
+th, td { border: 1px solid #cfd8dc; padding: 8px; text-align: left; }
+th { background: #eaf2f8; }
+.form-table td { border: 0; padding: 6px 8px; }
+.form-table td.label { width: 170px; font-weight: bold; }
+.form-table input[type=text], .form-table input[type=email], .form-table input[type=password],
+.form-table input[type=date], .form-table select, .form-table textarea { width: 100%; padding: 7px; }
+.wajib { color: #c62828; }
+.error { color: #b71c1c; font-size: 13px; margin-top: 3px; }
+.alert { padding: 10px 14px; margin: 0 0 14px; border-radius: 4px; }
+.alert-success { background: #e8f5e9; color: #1b5e20; border: 1px solid #a5d6a7; }
+.alert-error { background: #ffebee; color: #b71c1c; border: 1px solid #ef9a9a; }
+.btn, button { display: inline-block; padding: 7px 14px; background: #145a86; color: #fff; text-decoration: none; border: 0; border-radius: 4px; cursor: pointer; font-size: 14px; }
+.btn-danger { background: #c62828; }
+.inline { display: inline; margin: 0; }
+.footer { text-align: center; font-size: 14px; color: #607d8b; padding: 14px; }
+@media (max-width: 640px) { .layout { flex-direction: column; } .sidebar { width: 100%; } }
+table.info { width: auto; min-width: 320px; }
+table.info th { width: 100px; }
+.btn-danger { background: #c62828; }

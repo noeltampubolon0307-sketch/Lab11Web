@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # RewriteBase biasanya tidak perlu jika folder berada di bawah htdocs.
+    # Jika URL tidak terbaca, hapus tanda # dan sesuaikan dengan nama folder project:
+    # RewriteBase /Lab10Web/lab10_php_oop/
+
+    # File atau folder fisik (CSS, gambar) dilayani langsung
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Selain itu, teruskan ke front controller: /user/tambah -> index.php/user/tambah
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>
